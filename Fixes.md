@@ -1,2 +1,2 @@
-Fixed an often engine.dll crash (at binary level using a Hex Editor) being triggered by a supposed unnecessary condition on the source code. Uploaded on the Roleplay branch.
+Fixed an often engine.dll crash (at binary level using a Hex Editor) being triggered by a supposed unnecessary condition on the source code. Uploaded on the Roleplay branch. (Pending test)
 Reference: https://github.com/LestaD/SourceEngine2007/blob/master/se2007/engine/sv_packedentities.cpp#L234
