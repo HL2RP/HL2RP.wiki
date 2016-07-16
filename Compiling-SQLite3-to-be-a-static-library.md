@@ -1,3 +1,5 @@
+Linux:
+
 gcc -c -fPIC sqlite3.c
 
 gcc -shared -o libsqlite3.so -fPIC sqlite3.o
