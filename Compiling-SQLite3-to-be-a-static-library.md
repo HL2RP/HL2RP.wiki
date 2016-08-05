@@ -1,8 +1,8 @@
 Linux:
 
-gcc -c -fPIC sqlite3.c
+gcc -c -m32 -fPIC sqlite3.c
 
-gcc -shared -o libsqlite3.so -lpthread -fPIC sqlite3.o
+gcc -shared -m32 -o libsqlite3.so -lpthread -fPIC sqlite3.o
 
 "If your code is compiled with -fPIC, it's suitable for inclusion in a library - the library must be able to be relocated from its preferred location in memory to another address, there could be another already loaded library at the address your library prefers."
 
