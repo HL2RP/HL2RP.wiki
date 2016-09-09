@@ -1,0 +1,1 @@
+"static whatever x, y;" makes also y static
