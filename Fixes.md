@@ -1,4 +1,4 @@
-Fixed an often engine.dll crash (at binary level using a Hex Editor) being triggered by a supposed unnecessary condition on the source code. Uploaded on the Roleplay branch. (Pending test)
+Fixed an often engine.dll crash (at binary level using a Hex Editor) being triggered by a supposed unnecessary condition on the source code. Uploaded on Releases. (Pending test)
 
 Instruction changes:
 
