@@ -15,7 +15,7 @@ cl sqlite3.c
 lib /out:sqlite3.lib sqlite3.obj
 
 --------------------
-(Dynamic dll loading not working at least on Windows, it crashes after asking for sqlite3.dll on startup):
+(sqlite3 is already too small to load it dynamically)
 
 cl sqlite3.c -DSQLITE_API=__declspec(dllexport) // creates dynamic .lib of reduced size
 
