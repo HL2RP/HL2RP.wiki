@@ -15,7 +15,7 @@ cl sqlite3.c
 lib /out:sqlite3.lib sqlite3.obj
 
 --------------------
-(sqlite3 is already too small to load it dynamically)
+(sqlite3 is already too small to be dynamic library (+ dyn loading maybe), better static)
 
 cl sqlite3.c -DSQLITE_API=__declspec(dllexport) // creates dynamic .lib of reduced size
 
