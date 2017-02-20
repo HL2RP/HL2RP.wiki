@@ -1,16 +1,7 @@
-+------------+---------+
-|    Type    |  MySQL  |
-+------------+---------+
-| Header     | Top Row |
-| Auto Align | On      |
-+------------+---------+
-
-
-------------------------------
-| col1 | col2 | col3 |
-------------------------------
-| data1 | data2 | data3 |
-------------------------------
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
 
 
 <table>
