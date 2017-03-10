@@ -1,2 +1,2 @@
 Proven GetSteamID(CSteamID *pID) can't be used for networkidstring validation!!
-Use my overriden function CBasePlayer::GetNetworkIDString() instead (checking if character at index 0 is null terminator!)
+Use my overriden function CBasePlayer::GetNetworkIDString() instead (checking strlen > 0)
