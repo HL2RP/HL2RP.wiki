@@ -1,4 +1,4 @@
-# Debugging guide:
+# Debugging crashes guide:
 
 1. Add -nobreakpad (but never -nominidumps) to the SRCDS command-line options to enable the crash dumps.
 
