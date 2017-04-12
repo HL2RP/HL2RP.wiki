@@ -1,1 +1,3 @@
-Welcome to the source-sdk-2013 wiki!
+# Welcome to the source-sdk-2013 wiki!
+
+This project aims to create a Survival and entertaining Citizen and Combine experience set in the Half-Life 2 world. It also combines some of the very best concepts on the Roleplay gameservers seen on Half-Life 2: Deathmatch, and some features from Garry's Mod "HL2RP" mode, where a big part is similar (not explicitly a copy) to it, due to the self nature of the Half-Life 2 universe this modification recreates.
