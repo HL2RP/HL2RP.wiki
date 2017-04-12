@@ -7,7 +7,7 @@
 The Citizen is the main playable character of the scene. It needs resources to survive such as mainly [Citizen Rations](#citizen-ration). Can be controlled by players or by the AI system.
 
 ### Combine
-The Combine is the dominant force on the environment and can be controlled by players or by the AI system. It has the main goal of arresting criminal [Citizens](#citizen).
+The Combine is the dominant force on the universer and can be controlled by players or by the AI system. It has the main goal of arresting criminal [Citizens](#citizen).
 
 ### Citizen Ration
 ![Citizen Ration](https://vignette3.wikia.nocookie.net/half-life/images/8/85/Package.jpg/revision/latest?cb=20090527222827&path-prefix=en)
