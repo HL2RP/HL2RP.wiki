@@ -11,4 +11,4 @@ Placeholder.
 
 ### Citizen Ration
 ![Citizen Ration](https://vignette3.wikia.nocookie.net/half-life/images/8/85/Package.jpg/revision/latest?cb=20090527222827&path-prefix=en)
-Basic unit provided to [Citizens](#citizen) by [The Combine](#Combine) in regard to their appropiate behaviour as an exception. Contains some sort of packed food that heals them when used.
+Basic unit provided to [Citizens](#citizen) by [The Combine](#combine) in regard to their appropiate behaviour as an exception. Contains some sort of packed food that heals them when used.
