@@ -4,12 +4,16 @@
 
 ## An overview of the features
 ### Citizen
-The Citizen is the main playable character of the scene. It needs resources to survive such as mainly [Citizen Rations](#citizen-ration).
+The Citizen is the main playable character of the scene. It needs resources to survive such as mainly [Citizen Rations](#citizen-ration). Can be controlled by players or by the AI system.
 
 ### Combine
-Placeholder.
+The Combine is the dominant force on the environent and can be controlled by players or by the AI system. It has the main goal of arresting criminal [Citizens](#citizen).
 
 ### Citizen Ration
 ![Citizen Ration](https://vignette3.wikia.nocookie.net/half-life/images/8/85/Package.jpg/revision/latest?cb=20090527222827&path-prefix=en)
 
-Basic unit provided to [Citizens](#citizen) by [The Combine](#combine) in regard to their appropiate behaviour as an exception. Contains some sort of packed food that heals them when used.
+Basic unit provided to [Citizens](#citizen) by [The Combine](#combine) in regard to their appropiate behaviour as an exception. Contains some sort of prepared food that heals them when used.
+
+### Ration Dispenser
+![Ration Dispenser](http://combineoverwiki.net/images/5/51/Combine_dispenser_model.jpg)
+Machinery controlled by [The Combine](#combine) that has the purpose of dispensing [Citizen Rations](#citizen-ration) without their presence, in order to save them physical efforts and keep being efficient on their city control. It only serves [Citizen Rations](#citizen-ration) to [Citizens](#citizen) who are clean from crime, otherwise if criminals attempt to use it, it will alert [The Combine](#combine) with the location of it, playing an alarm sound and registering more crime for the offenders.
