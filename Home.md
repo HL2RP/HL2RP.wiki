@@ -4,7 +4,7 @@
 
 ## An overview of the features
 ### Citizen
-The Citizen is the main playable character of the scene. It needs resources to survive such as mainly [Citizen Rations](#Citizen-Ration). The simulated real-life money seen on HL2:DM RP is not a feature here, because it does not fit with the purpose of this universe.
+The Citizen is the main playable character of the scene. It needs resources to survive such as mainly [Citizen Rations](#citizen-ration). The simulated real-life money seen on HL2:DM RP is not a feature here, because it does not fit with the purpose of this universe.
 
 ### Citizen Ration
 ![Citizen Ration](https://vignette3.wikia.nocookie.net/half-life/images/8/85/Package.jpg/revision/latest?cb=20090527222827&path-prefix=en)
