@@ -6,6 +6,9 @@
 ### Citizen
 The Citizen is the main playable character of the scene. It needs resources to survive such as mainly [Citizen Rations](#citizen-ration).
 
+### Combine
+Placeholder.
+
 ### Citizen Ration
-<img src="https://vignette3.wikia.nocookie.net/half-life/images/8/85/Package.jpg/revision/latest?cb=20090527222827&path-prefix=en" alt="Citizen Ration" style="height: 50px; width: 50px;"></img>
+![Citizen Ration](https://vignette3.wikia.nocookie.net/half-life/images/8/85/Package.jpg/revision/latest?cb=20090527222827&path-prefix=en)
 Basic unit provided to [Citizens](#citizen) by [The Combine][#combine] in regard to their appropiate behaviour as an exception. Contains some sort of packed food that heals them when used.
