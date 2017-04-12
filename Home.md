@@ -4,7 +4,7 @@ This project aims to create a Survival and entertaining Citizen and Combine expe
 
 ## An overview of the features
 ### Citizen
-The Citizen is the main playable characters of the scene. They need resources to survive such as mainly [[Citizen Rations|### Citizen Ration]]. The real-life money simulation seen on HL2DM RP is not a feature here, because it was identified that this gameplay style does not fit in this new generation.
+The Citizen is the main playable character of the scene. They need resources to survive such as mainly [[Citizen Rations|###CitizenRation]]. The real-life money currencies seen on HL2DM RP is not a feature here, because it does not fit with the purpose of this world.
 
 ### Citizen Ration
 Test.
