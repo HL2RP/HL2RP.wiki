@@ -6,4 +6,4 @@ A minimum amount of Combines will spawn with more priority at the saved Combine 
 ### Citizen Ration
 
 ### Ration Dispenser
-They must add only a small amount of crime to criminal [Citizens](#citizen).
+They must add only a small amount of crime to criminal [Citizens](#citizen) who attempt to use it.
