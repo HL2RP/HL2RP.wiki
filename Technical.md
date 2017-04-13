@@ -2,7 +2,7 @@
 
 ### Combine
 A minimum amount of Combines will spawn on map start with more priority at the saved Combine map points added by administrators and at the map internal ones preferably in a circular way until reaching that amount. Map spawns are used in following left to right priority: info_player_combine, info_player_start, info_player_deathmatch, info_player_rebel.
-They should have an anti-stuck system too like Citizens do, otherwise it can be bad for not being able of chasing and attacking criminals. The Combines respawn after a fixed time when they get killed at the same spawnpoints than on map start.
+They should have an anti-stuck system too like Citizens do, otherwise it can be bad for not being able of chasing and attacking criminals. The Combines respawn after a fixed time when they get killed the same way as on map start.
 
 ### Citizen Ration
 
