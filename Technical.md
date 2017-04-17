@@ -1,8 +1,12 @@
 ### Citizen
 
 ### Combine
-A minimum amount of Combines will spawn on map start with more priority at the saved Combine map points added by administrators and at the map internal ones preferably in a circular way until reaching that amount. Map spawns are used in following left to right priority: info_player_combine, info_player_start, info_player_deathmatch, info_player_rebel.
-They should have an anti-stuck system too like Citizens do, otherwise it can be bad for not being able of chasing and attacking criminals. The Combines respawn after a fixed time when they get killed the same way as on map start.
+#### Spawning
+A minimum amount of Combines will spawn on map start with more priority at the saved Combine map points added by administrators and at the map internal ones preferably in a circular way until reaching that amount. Map spawns are used in following left to right priority: info_player_combine, info_player_start, info_player_deathmatch, info_player_rebel. The Combines respawn after a fixed time when they get killed the same way as on map start.
+#### In-Action
+It will actively detect and chase the criminal with highest crime it is able to see, attacking him with a fire weapon when he is also using a fireable one (maybe only when having bullets to make more sense), and otherwise holding a stunstick representing the Combine is on the cuffing mode going to arrest him. When there is a high degree of action (fighting) going on between Combines and Citizens, best war music tracks from Half-Life 2 will play to excite everyone on the game.
+#### Other
+They should have an anti-stuck system too like Citizens do, otherwise it can be bad for not being able of chasing and attacking criminals. 
 
 ### Citizen Ration
 
