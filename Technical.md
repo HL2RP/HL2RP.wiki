@@ -1,4 +1,6 @@
 ### Citizen
+#### Controlled by A.I.
+On the best conditions, he randomly walks around freely. If his role is being a Vendor or other sort of "static" city worker, then he will stay near his job position but being able to walk still. When he is attacked by player Citizens, he will fight back if having a weapon (not all should have weapons). The rule of staying near his work position still applies even when shooting attackers. He should respawn when getting killed after a fixed amount of time at his initial saved position.
 
 ### Combine
 #### Controlled by player
@@ -10,7 +12,7 @@ Upon successfully cuffing a Citizen, he will not be able to do any physical inte
 ##### Spawning
 A minimum amount of Combines will spawn on map start within the same points logic than [Player ones Spawning](#spawning). They will respawn after a fixed time when they get killed the same way as on map start.
 ##### In-Action
-It will actively detect and chase the criminal with highest crime it is able to see, attacking him with a fire weapon when he is also using a fireable one (maybe only when having bullets to make more sense), and otherwise holding a stunstick representing the Combine is on the cuffing mode going to arrest him. When there is a high degree of action (fighting) going on between Combines and Citizens, best war music tracks from Half-Life 2 will play to excite everyone on the game. As soon as Combine reaches a criminal and is able to arrest him, he will do so with hitting him the Stunstick (changing to this weapon first if it was not selected). Upon successfully cuffing a Citizen, he will be teleported instantly to the jails.
+It will actively detect and chase the criminal with highest crime it is able to see, attacking him with a fire weapon when he is also using a fireable one (maybe only when having bullets to make more sense), and otherwise holding a stunstick representing the Combine is on the cuffing mode going to arrest him. When there is a high degree of action (fighting) going on between Combines and Citizens, best war music tracks from Half-Life 2 will play to excite everyone on the game. As soon as Combine reaches a criminal and is able to arrest him, he will do so with hitting him the Stunstick (changing to this weapon first if it was not selected). Upon successfully cuffing a Citizen, he will be teleported instantly to the jails. When it does not have any visible criminal, it will walk randomly around.
 ##### Other
 It should have an anti-stuck system too like Citizens do, otherwise it can be bad for not being able of chasing and attacking criminals. 
 
