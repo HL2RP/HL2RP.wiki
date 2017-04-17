@@ -3,12 +3,12 @@
 ### Combine
 #### Controlled by player
 ##### Spawning
-It spawns on map start with more priority at the saved map points added by administrators and at the map internal ones preferably in a circular way until reaching that amount. Map spawns are used in following left to right priority: info_player_combine, info_player_start, info_player_deathmatch, info_player_rebel. The Combines respawn after a fixed time when they get killed the same way as on map start.
+It spawns on map start with more priority at the saved map points added by administrators and at the map internal ones preferably in a circular way until reaching that amount. Map spawns are used in following left to right priority: info_player_combine, info_player_start, info_player_deathmatch, info_player_rebel.
 ##### In-Action
 Upon successfully cuffing a Citizen, he will not be able to do any physical interaction but instead switch to an humilliation pose if available on his model (for example laying or ground or standing still but with a scared gesture). At that time he will also become parented (with collisions disabled) to the Combine who cuffed him, who must then take him to the jails. If that Combine gets killed during this process then the Citizen will be able to act normally again (being a criminal still). Once a Combine player successfully puts him on jails (maybe checking that automatically), he will be able to move but not to use items or attack.
 #### Controlled by A.I.
 ##### Spawning
-A minimum amount of Combines will spawn on map start within the same logic than [Player ones Spawning](#spawning).
+A minimum amount of Combines will spawn on map start within the same points logic than [Player ones Spawning](#spawning). They will respawn after a fixed time when they get killed the same way as on map start.
 ##### In-Action
 It will actively detect and chase the criminal with highest crime it is able to see, attacking him with a fire weapon when he is also using a fireable one (maybe only when having bullets to make more sense), and otherwise holding a stunstick representing the Combine is on the cuffing mode going to arrest him. When there is a high degree of action (fighting) going on between Combines and Citizens, best war music tracks from Half-Life 2 will play to excite everyone on the game. As soon as Combine reaches a criminal and is able to arrest him, he will do so with hitting him the Stunstick (changing to this weapon first if it was not selected). Upon successfully cuffing a Citizen, he will be teleported instantly to the jails.
 ##### Other
