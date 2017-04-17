@@ -17,7 +17,6 @@ It should have an anti-stuck system too like Citizens do, otherwise it can be ba
 ### Citizen Ration
 
 ### Ration Dispenser
-They must add only a small amount of crime to criminal Citizens who attempt to use it.
 
 ### Standalone vs. HL2:DM implementations
 
