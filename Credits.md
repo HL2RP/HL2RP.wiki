@@ -1,0 +1,2 @@
+· **Markworth** for compiling suitcase and rations viewmodels. [Download](http://gamebanana.com/skins/79996)
+· **Devastated** for the following HL2MP fixes: fake crouching height viewed from other players and grenades passing walls / doors.
