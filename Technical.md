@@ -29,4 +29,4 @@ It should have an anti-stuck system too like Citizens do, otherwise it can be ba
 | HUDs | Corresponding API | Corresponding hudmessage functions |
 | Compatible anim models | Make .mdl anim overriding default path and which links to MP and SP extracted animations with also different paths | Server side CompatAnimModel features, which uses full character models with different paths than client-side defaults |
 
-![RP Fast DAL model](https://drive.google.com/file/d/0B14sztBc2CfjNDhmaHR0bjJsQnM/view)
+![RP Fast DAL model](https://lh6.googleusercontent.com/2cRohw3ITXsd95-iVv42qLwrmyjvnkiG0XcpHzd8nByovITF--WqYzpZbxVArTshXRC57v8ryTeJMBI=w1600-h750)
