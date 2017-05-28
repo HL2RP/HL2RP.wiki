@@ -28,3 +28,5 @@ It should have an anti-stuck system too like Citizens do, otherwise it can be ba
 | Vehicle camera affecting other players | Change the call "engine->SetAngles" or similar to an angle's function of the player | Sending fake m_bEnterAnimOn from the corresponding network declaration |
 | HUDs | Corresponding API | Corresponding hudmessage functions |
 | Compatible anim models | Make .mdl anim overriding default path and which links to MP and SP extracted animations with also different paths | Server side CompatAnimModel features, which uses full character models with different paths than client-side defaults |
+
+![RP Fast DAL model](https://drive.google.com/open?id=0B14sztBc2CfjNDhmaHR0bjJsQnM)
