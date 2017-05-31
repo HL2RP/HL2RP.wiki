@@ -20,6 +20,11 @@ It should have an anti-stuck system too like Citizens do, otherwise it can be ba
 
 ### Ration Dispenser
 
+### DB interaction regarding goods
+- If some benefits aren't loaded yet, and more of them are given, send an additive query to the database with the new obtained goods amount.
+- If some benefits aren't loaded yet, and part of them is removed, don't decrease the amount on DB, because stored benefits are always additive on loading too.
+- When benefits are loaded, increase them on the player instead of overriding the DB amount (same additive principle)
+
 ### Standalone vs. HL2:DM implementations
 
 | Feature  | Standalone | HL2MP |
