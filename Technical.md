@@ -25,7 +25,7 @@ It should have an anti-stuck system too like Citizens do, otherwise it can be ba
 ### DB interaction regarding benefits
 - If some benefits with more than a single unit as maximum (e.g. ammo), aren't loaded yet from database, and that amount changes, an "insert or update" operation is sent to the database in an additive manner, since otherwise trying to set the new amount would override the amount that maybe was already stored, which would be senseless. Benefits with a single unit as maximum (such as a player weapon) are not affected by these thoughts.
 - If benefits with a single unit as maximum (the weapon example again) aren't loaded yet from database, and they are removed, they don't get dropped from database.
-- When benefits are retrieved from database, they are added up to the player instead of overrided with the database amounts (ammo example). It would senseless and cause instant player disappointment. Same principle as the mentioned database updating logic.
+- When benefits are retrieved from database, they are added up to the player instead of overrided with the database amounts (ammo example). Otherwise it would senseless and cause instant player disappointment. Same principle as the mentioned database updating logic.
 
 ### Standalone vs. HL2:DM implementations
 
