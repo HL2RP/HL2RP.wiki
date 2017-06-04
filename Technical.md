@@ -1,3 +1,4 @@
+## Mod playing related
 ### Citizen
 #### Controlled by A.I.
 On the best conditions, he randomly walks around freely. If his role is being a Vendor or other sort of "static" city worker, then he will stay near his job position but being able to walk still. When he is attacked or robbed by player Citizens, he will fight back if having a weapon (not all should have weapons). The rule of staying near his work position still applies even when shooting attackers. He should respawn when getting killed after a fixed amount of time at his initial saved position.
@@ -20,6 +21,7 @@ It should have an anti-stuck system too like Citizens do, otherwise it can be ba
 
 ### Ration Dispenser
 
+## Internals related
 ### DB interaction regarding goods
 - If some benefits aren't loaded yet, and more of them are given, send an additive query to the database with the new obtained goods amount.
 - If some benefits aren't loaded yet, and part of them is removed, don't decrease the amount on DB, because stored benefits are always additive on loading too.
@@ -34,6 +36,9 @@ It should have an anti-stuck system too like Citizens do, otherwise it can be ba
 | HUDs | Corresponding API | Corresponding hudmessage functions |
 | Compatible anim models | Make .mdl anim overriding default path and which links to MP and SP extracted animations with also different paths | Server side CompatAnimModel features, which uses full character models with different paths than client-side defaults |
 
-### Database Manager basic diagram (Fast DAL - fastdal.cpp)
+### External plugins compatibility
+The mod aims to provide a generic, no vendor specific, compatibility with external plugins where viable to carry out. This means ensuring that same kinds of actions triggered by the mod and external plugins produce equally safe outputs. Here are some featured/planned compatibilities that can cause undesired results otherwise:
 
-![RP Fast DAL model](https://lh6.googleusercontent.com/2cRohw3ITXsd95-iVv42qLwrmyjvnkiG0XcpHzd8nByovITF--WqYzpZbxVArTshXRC57v8ryTeJMBI=w1600-h750)
+- Dialog priority rectifier: networked dialogs in Source, such as menus, have an associated priority level. When a dialog is being displayed to the player, only other dialogs with higher priority can override the existing and be shown to the player. This rectifier component hooks into the code that is executed when a new dialog is about to be send to a player (from any source -either mod or external-), in order to fix the incoming dialog's priority level with the maximum one between it and the priority from the last one sent, again by any source (this data is remembered by the mod at each server-side player representation, and updated when necessary). All this process will effectively display the incoming dialog to that player. Note that this won't succeed with players that connect having a dialog with enough priority, until they close it or it gets closed automatically after the related dialog time (Source allows max. 200 seconds).
+
+- HL2 player properties changes detector: this feature is related with database syncing. Certain common player goods such as ammo/weapons can be updated from external plugins by either triggering or not few functions on the mod (pieces of code), that in place the mod always triggers when doing those updates. While relaying on these functions would be the natural, clean and more efficient way to update those changes on the database, if it behaved like that (putting now the ammo changes as an example), then inconsistent, fake ammo amounts would be stored on database and load different ammo when player joined later on the server (the database updating is ment to be done in real time instead of being triggered on occasional events such as disconnecting, as done more typically by plugins). This compatibility component detects those property changes directly in order to trigger such database updates.
