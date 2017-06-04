@@ -1,4 +1,4 @@
-## Mod playing related
+# Mod playing related
 ### Citizen
 #### Controlled by A.I.
 On the best conditions, he randomly walks around freely. If his role is being a Vendor or other sort of "static" city worker, then he will stay near his job position but being able to walk still. When he is attacked or robbed by player Citizens, he will fight back if having a weapon (not all should have weapons). The rule of staying near his work position still applies even when shooting attackers. He should respawn when getting killed after a fixed amount of time at his initial saved position.
