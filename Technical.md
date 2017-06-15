@@ -22,7 +22,6 @@ It should have an anti-stuck system too like Citizens do, otherwise it can be ba
 ### Ration Dispenser
 
 ## Internals related
-
 ### Standalone vs. HL2:DM implementations
 
 | Feature  | Standalone | HL2MP |
