@@ -35,7 +35,7 @@ It should have an anti-stuck system too like Citizens do, otherwise it can be ba
 The mod aims to provide compatibility with external plugins where viable to carry out. This means ensuring actions triggered by both the mod and external plugins produce consistent results. Here are some featured/planned compatibilities necessary for correct logic behaviour:
 
 #### Dialog priority rectifier
-- Attempts to ensure that dialogs (e.g. menus) sent over the network from all sources are successdully displayed to the players (in Source, these dialogs have an associated level which will block incoming ones with lower level than the one that is currently displayed).
+- Attempts to ensure that dialogs (e.g. menus) sent over the network from all sources are successfully displayed to the players (in Source, these dialogs have an associated level which will block incoming ones with lower level than the one that is currently displayed).
 
 #### Player vars change detector
 - Listens for changes happening on networked properties which are saved in database (e.g. health or ammo) in order to run the sync operations on the real-time sync processor.
