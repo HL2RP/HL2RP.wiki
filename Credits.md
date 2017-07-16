@@ -4,5 +4,5 @@
 1. Fake crouching height viewed from outside POV which represented an advantage while combatting other players
 2. Grenades passing walls, doors or other obstacles when being thrown
 
-- LoganHere for translating Russian phrases
-- Prototype for translating Russian phrases
+- **LoganHere** for translating Russian phrases
+- **Prototype** for translating Russian phrases
