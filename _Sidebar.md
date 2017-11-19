@@ -1,0 +1,1 @@
+[Credits test](https://github.com/AdRiAnIlloO/hl2rp-sdk-2013/wiki/Credits)
