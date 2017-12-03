@@ -4,8 +4,11 @@
 
 ## Table of Contents
 
-1. [Overview](https://github.com/AdRiAnIlloO/hl2rp-sdk-2013/wiki/1.-Overview)
+1. [Overview](https://github.com/AdRiAnIlloO/hl2rp-sdk-2013/wiki/1.-Overview)  
 2. [Technical](https://github.com/AdRiAnIlloO/hl2rp-sdk-2013/wiki/2.-Technical)  
-2.1. [Commits for Valve](https://github.com/AdRiAnIlloO/hl2rp-sdk-2013/wiki/2.1.-Commits-for-Valve)  
-2.2. [Code build switch macros](https://github.com/AdRiAnIlloO/hl2rp-sdk-2013/wiki/2.2.-Internal-build-switch-macros)
-3. [Credits](https://github.com/AdRiAnIlloO/hl2rp-sdk-2013/wiki/3.-Credits)
+2.1. [VSP compatibility (SourceMod)](https://github.com/AdRiAnIlloO/hl2rp-sdk-2013/wiki/2.1.-VSP-compatibility-(SourceMod))  
+3. [Project development](https://github.com/AdRiAnIlloO/hl2rp-sdk-2013/wiki/3.-Project-development)  
+3.1. [Commits for Valve](https://github.com/AdRiAnIlloO/hl2rp-sdk-2013/wiki/3.1.-Commits-for-Valve)  
+3.2. [Code build switch macros](https://github.com/AdRiAnIlloO/hl2rp-sdk-2013/wiki/3.2.-Internal-build-switch-macros)  
+3.3. [Code organization rules](https://github.com/AdRiAnIlloO/hl2rp-sdk-2013/wiki/3.3.-Code-organization-rules)  
+4. [Credits](https://github.com/AdRiAnIlloO/hl2rp-sdk-2013/wiki/3.-Credits)  
