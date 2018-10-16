@@ -1,6 +1,6 @@
 # Welcome to the Half-Life 2: Roleplay wiki!
 
-> This project aims to create an entertaining experience mainly focuded on both the Citizen and Combine factions, set in the Half-Life 2 world. It reuses concepts from classic Roleplaying schemas that ran on popular games such as Half-Life 2: Deathmatch and Garry's Mod's. It also aims to bring back old memories from these gamemodes.
+> This project aims to create an entertaining experience mainly focuded on both the Citizen and Combine factions, set in the Half-Life 2 world. It reuses concepts from classic Roleplaying schemas that ran on popular games such as Half-Life 2: Deathmatch and Garry's Mod's. It also aims to bring back old memories from these experiences.
 
 ## Table of Contents
 
