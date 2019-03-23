@@ -6,8 +6,6 @@
 
 1. [Overview](https://github.com/HL2RP/HL2RP/wiki/1.-Overview)  
 2. [Technical](https://github.com/HL2RP/HL2RP/wiki/2.-Technical)  
-2.1. [VSP compatibility (SourceMod)](https://github.com/HL2RP/HL2RP/wiki/2.1.-VSP-compatibility-(SourceMod))  
-3. [Project development](https://github.com/HL2RP/HL2RP/wiki/3.-Project-development)  
-3.1. [Code build switch macros](https://github.com/HL2RP/HL2RP/wiki/3.1.-Code-build-switch-macros)  
-3.2. [Code organization rules](https://github.com/HL2RP/HL2RP/wiki/3.1.-Code-organization-rules)  
-4. [Credits](https://github.com/HL2RP/HL2RP/wiki/4.-Credits)  
+3. [Code build switch macros](https://github.com/HL2RP/HL2RP/wiki/3.-Code-build-switch-macros)  
+4. [Testing yourself](https://github.com/HL2RP/HL2RP/wiki/4.-Testing-yourself)  
+5. [Credits](https://github.com/HL2RP/HL2RP/wiki/5.-Credits)  
