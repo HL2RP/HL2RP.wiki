@@ -20,9 +20,9 @@ docker run -it --privileged -p 22:22 -p 27015-27030:27015-27030 -p 27015-27030:2
 
 `create-hl2rp-dedicated-pub-projects` -> Create projects targetting the `hl2rp` server folder (publish)
 
-`compile-hl2rp-dedicated-debug` -> Compile `CFG=release` projects initially generated via one of `create-*` commands above
+`compile-hl2rp-dedicated-debug` -> Compile `CFG=debug` projects initially generated via one of `create-*` commands above
 
-`compile-hl2rp-dedicated-release` -> Compile `CFG=debug` projects initially generated via one of `create-*` commands above
+`compile-hl2rp-dedicated-release` -> Compile `CFG=release` projects initially generated via one of `create-*` commands above
 
 `deploy-hl2rp-server-debug` -> Deploy `CFG=debug` binaries targetting the `mod_hl2rp` server folder (develop)
 
